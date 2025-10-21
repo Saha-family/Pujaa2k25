@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="image.css" />
+  </head>
+  <body>
+    <div class="main">
+      <div class="heading">Maha Kumbh <span>Prayagraj</span> (24/02/2025)</div>
+    
+      <div class="img-box">
+        <div class="coloumn1" id="col1"></div>
+        <div class="coloumn1" id="col2"></div>
+        <div class="coloumn1" id="col3"></div>
+      </div>
+    </div>
+
+    <script>
+      const total = 273;
+  const col1 = document.getElementById("col1");
+  const col2 = document.getElementById("col2");
+  const col3 = document.getElementById("col3");
+
+  for (let i = 1; i <= total; i++) {
+    const a = document.createElement("a");
+    a.href = `pic   (${i}).jpg`;
+    const img = document.createElement("img");
+    img.src = `pic   (${i}).jpg`;
+    a.appendChild(img);
+
+    // distribute equally
+    if (i % 3 === 1) col1.appendChild(a);
+    else if (i % 3 === 2) col2.appendChild(a);
+    else col3.appendChild(a);
+  }
+    </script>
+  </body>
+</html>
